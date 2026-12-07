@@ -1,0 +1,53 @@
+# Rust build artifacts
+**/target/
+
+# Compiled binaries
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+logs/*.log
+logs/*.jsonl
+
+# Temporary files
+*.tmp
+*.swp
+*.bak
+*~
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Source editor backups
+*.save
+*.save.*
+
+# Configuration backups
+*.backup
+*.backup.*
+config/firewall.json.*
+
+# Profiling artifacts
+perf.data
+perf.data.*
+
+# Runtime logs
+logs/*.log.*
+logs/*.jsonl.*
+
+# Accidental local artifacts
+/engine/NF_DROP
+/engine/return
+/engine/{

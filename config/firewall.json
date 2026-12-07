@@ -1,0 +1,97 @@
+{
+  "default_action": "Deny",
+  "rules": [
+    {
+      "id": 1,
+      "name": "Allow HTTPS",
+      "priority": 10,
+      "source_ip": null,
+      "destination_ip": null,
+      "protocol": "Tcp",
+      "source_port": null,
+      "destination_port": 443,
+      "action": "Allow",
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "Allow DNS",
+      "priority": 20,
+      "source_ip": null,
+      "destination_ip": null,
+      "protocol": "Udp",
+      "source_port": null,
+      "destination_port": 53,
+      "action": "Allow",
+      "enabled": true
+    },
+    {
+      "id": 3,
+      "name": "Block SSH",
+      "priority": 30,
+      "source_ip": null,
+      "destination_ip": null,
+      "protocol": "Tcp",
+      "source_port": null,
+      "destination_port": 22,
+      "action": "Deny",
+      "enabled": true
+    },
+    {
+      "id": 4,
+      "name": "Allow ICMP Echo Request",
+      "priority": 40,
+      "source_ip": null,
+      "destination_ip": null,
+      "protocol": "Icmp",
+      "source_port": null,
+      "destination_port": null,
+      "icmp_type": 8,
+      "icmp_code": 0,
+      "action": "Allow",
+      "enabled": true
+    },
+    {
+      "id": 5,
+      "name": "Allow ICMPv6 Echo Request",
+      "priority": 50,
+      "source_ip": null,
+      "destination_ip": null,
+      "protocol": "Icmpv6",
+      "source_port": null,
+      "destination_port": null,
+      "icmp_type": 128,
+      "icmp_code": 0,
+      "action": "Allow",
+      "enabled": true
+    },
+    {
+      "id": 6,
+      "name": "Allow ICMPv6 Neighbor Advertisement",
+      "priority": 60,
+      "source_ip": null,
+      "destination_ip": null,
+      "protocol": "Icmpv6",
+      "source_port": null,
+      "destination_port": null,
+      "icmp_type": 136,
+      "icmp_code": 0,
+      "action": "Allow",
+      "enabled": true
+    },
+    {
+      "id": 7,
+      "name": "Allow ICMPv6 Neighbor Solicitation",
+      "priority": 55,
+      "source_ip": null,
+      "destination_ip": null,
+      "protocol": "Icmpv6",
+      "source_port": null,
+      "destination_port": null,
+      "icmp_type": 135,
+      "icmp_code": 0,
+      "action": "Allow",
+      "enabled": true
+    }
+  ]
+}
